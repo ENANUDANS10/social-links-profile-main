@@ -1,15 +1,23 @@
-.profile-location {
-  color: hsl(75, 94%, 57%);
-  font-weight: 600;
-  margin-bottom: 0.3rem;
-  display: inline-block;
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  background: hsl(0, 0%, 8%);
+  font-family: 'Inter', sans-serif;
+  color: hsl(0, 0%, 100%);
+  min-height: 100vh;
 }
-.profile-name {
-  font-weight: 700;
-  font-size: 1.3rem;
-  display: block;
-  margin-bottom: 0.3rem;
+
+.container {
+  max-width: 380px;
+  margin: 3rem auto;
+  padding: 2rem 1.5rem;
+  background: hsl(0, 0%, 12%);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  text-align: center;
 }
+
 .profile-avatar {
   display: block;
   width: 96px;
@@ -17,31 +25,30 @@
   object-fit: cover;
   border-radius: 50%;
   margin: 0 auto 1.5rem auto;
-  border: 3px solid #444;
+  border: 3px solid hsl(75, 94%, 57%);
 }
-.profile-info {
-  margin-bottom: 2.5rem;
+
+.profile-name {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+  display: block;
 }
-body {
-  background: #000;
-}
-/* Main container styling */
-.container {
-  max-width: 380px;
-  margin: 3rem auto;
-  padding: 2rem 1.5rem;
-  background: #222;
-  border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
-  color: #fff;
-  text-align: center;
+
+.profile-location {
+  color: hsl(75, 94%, 57%);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  display: inline-block;
+  font-size: 1rem;
 }
 
 .profile-info {
   margin-bottom: 2rem;
   font-size: 1.1rem;
+  color: hsl(0, 0%, 80%);
 }
-/* Arrange social link buttons vertically */
+
 .social-links {
   display: flex;
   flex-direction: column;
@@ -59,14 +66,35 @@ body {
   font-size: 1rem;
   border: none;
   border-radius: 8px;
-  background: #333;
-  color: #fff;
+  background: hsl(0, 0%, 20%);
+  color: hsl(0, 0%, 100%);
   cursor: pointer;
-  transition: background 0.2s;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
 }
 
 .social-links button:hover {
-  background: #555;
+  background: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
 }
- .attribution { font-size: 11px; text-align: center; }
- .attribution a { color: hsl(228, 45%, 44%); }
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 2rem;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Responsive for mobile */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.2rem 0.5rem;
+    max-width: 95vw;
+  }
+  .social-links button {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+  }
+}
